@@ -1,0 +1,300 @@
+/* Variáveis de design system */
+:root {
+  --primary-color: #2563eb;
+  --success-color: #10b981;
+  --error-color: #ef4444;
+  --warning-color: #f59e0b;
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-500: #6b7280;
+  --gray-700: #374151;
+  --gray-900: #111827;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  --radius: 8px;
+}
+
+/* Container Principal */
+.cliente-details-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background: var(--gray-50);
+  min-height: 100vh;
+}
+
+/* Header */
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.back-button {
+  background: white;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.back-button:hover {
+  background: var(--gray-100);
+  border-color: var(--gray-300);
+}
+
+/* Card do Cliente */
+.cliente-card {
+  background: white;
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 20px;
+}
+
+.cliente-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.cliente-info h2 {
+  margin: 0 0 4px 0;
+  color: var(--gray-900);
+}
+
+.contact-info {
+  display: flex;
+  gap: 16px;
+}
+
+.contact-item {
+  color: var(--gray-500);
+  font-size: 14px;
+}
+
+/* Card de Saldo */
+.saldo-card {
+  padding: 20px;
+  border-radius: var(--radius);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.saldo-card.negative {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+.saldo-card.positive {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+}
+
+.saldo-label {
+  font-size: 14px;
+  color: var(--gray-500);
+  margin-bottom: 8px;
+}
+
+.saldo-value {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.saldo-card.negative .saldo-value {
+  color: var(--error-color);
+}
+
+.saldo-card.positive .saldo-value {
+  color: var(--success-color);
+}
+
+.saldo-status {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Cards de Resumo */
+.resumo-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.resumo-card {
+  background: white;
+  padding: 16px;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.resumo-card.entrada {
+  border-left: 4px solid var(--success-color);
+}
+
+.resumo-card.saida {
+  border-left: 4px solid var(--error-color);
+}
+
+.resumo-icon {
+  font-size: 24px;
+}
+
+.resumo-label {
+  display: block;
+  font-size: 12px;
+  color: var(--gray-500);
+  margin-bottom: 4px;
+}
+
+.resumo-value {
+  display: block;
+  font-weight: bold;
+  color: var(--gray-900);
+}
+
+/* Lista de Lançamentos */
+.lancamentos-section {
+  background: white;
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.badge {
+  background: var(--primary-color);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.lancamento-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.lancamento-item:last-child {
+  border-bottom: none;
+}
+
+.lancamento-icon {
+  font-size: 20px;
+}
+
+.lancamento-info {
+  flex: 1;
+}
+
+.lancamento-descricao {
+  font-weight: 500;
+  color: var(--gray-900);
+  margin-bottom: 4px;
+}
+
+.lancamento-date {
+  font-size: 12px;
+  color: var(--gray-500);
+}
+
+.lancamento-value {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.lancamento-value.positive {
+  color: var(--success-color);
+}
+
+.lancamento-value.negative {
+  color: var(--error-color);
+}
+
+/* Estados Vazios */
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--gray-500);
+}
+
+.empty-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+/* Loading e Error */
+.loading-container, .error-container {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid var(--gray-200);
+  border-left: 4px solid var(--primary-color);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 16px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.error-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.btn-retry, .btn-secondary {
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+  margin: 0 8px;
+}
+
+.btn-retry {
+  background: var(--primary-color);
+  color: white;
+}
+
+.btn-secondary {
+  background: var(--gray-200);
+  color: var(--gray-700);
+}

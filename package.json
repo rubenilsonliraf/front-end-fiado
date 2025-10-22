@@ -3,6 +3,9 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "description": "Frontend da aplicação.",
+  "author": "Seu Nome",
+  "main": "non-existent-entry.js",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -10,8 +13,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "lucide-react": "^0.546.0",
+    "qrcode.react": "^4.2.0",
     "react": "^19.1.1",
-    "react-dom": "^19.1.1"
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.4"
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",
