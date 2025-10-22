@@ -1,0 +1,10 @@
+/* src/components/TelaVendaDiaria.css */
+.venda-diaria-container { padding: 20px; max-width: 1200px; margin: 0 auto; }
+.venda-diaria-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.venda-diaria-content { display: flex; gap: 2rem; }
+.form-coluna { flex: 1; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.lista-coluna { flex: 2; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.venda-form { display: flex; flex-direction: column; gap: 1rem; }
+.vendas-list { list-style: none; padding: 0; margin: 0; max-height: 400px; overflow-y: auto; }
+.vendas-list li { display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid #eee; }
+.vendas-list li:last-child { border-bottom: none; }

@@ -1,0 +1,86 @@
+.lista-clientes-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.lista-clientes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.btn-voltar {
+  background-color: #7f8c8d;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.total-divida-box {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.total-divida-box h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #34495e;
+}
+
+.clientes-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.clientes-table th,
+.clientes-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.clientes-table th {
+  background-color: #ecf0f1;
+}
+
+.clientes-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.clientes-table td a {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 10px;
+}
+
+.actions-cell button {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+.btn-acao-compra {
+  background-color: #e67e22; /* Laranja */
+}
+
+.btn-acao-pagamento {
+  background-color: #2ecc71; /* Verde */
+}
